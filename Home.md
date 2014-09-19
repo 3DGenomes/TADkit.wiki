@@ -1,0 +1,25 @@
+**TADkit.js** is a JavaScript library for viewing 3D genome structures with genomic data overlays. **TADkit** helps visualize coordinate data derived from techniques (eg. Hi-C) using:
+* HTML via Angular
+* WebGL via THREE.js
+* SVG charts via D3.js
+
+## Resources
+
+* [Introduction](http://3dgenomes.org/)
+* [Examples Gallery](/3DGenomes/TADkit/wiki/Gallery)
+* [Tutorials and Talks](/3DGenomes/TADkit/wiki/Tutorials)
+* [API Reference](/3DGenomes/TADkit/wiki/API-Reference)
+* [Release Notes](/3DGenomes/TADkit/releases)
+
+## Browser / Platform Support
+
+TADkit supports recent browser technology, (> IE). D3 is tested against Firefox, Chrome, Safari, IE9+, Android and iOS.
+
+## Installing
+
+
+## Using
+
+
+## Modifying
+
